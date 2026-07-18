@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background: linear-gradient(
+180deg,
+#2D7F91 0%,
+#56C7C4 35%,
+#8EDFD8 93%,
+#F4E6D3 100%);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:#F8FAF8;
+
+}
+
+.hero{
+
+    width:90%;
+
+    max-width:450px;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+.top{
+
+    letter-spacing:8px;
+
+    font-size:18px;
+
+    opacity:.8;
+
+}
+
+h1{
+
+    font-size:82px;
+
+    font-weight:300;
+
+    margin-top:10px;
+
+}
+
+.subtitle{
+
+    font-family:'Pinyon Script',cursive;
+
+    font-size:42px;
+
+    color:#ffe7a0;
+
+    margin-top:-10px;
+
+}
+
+.line{
+
+    width:120px;
+
+    height:2px;
+
+    background:#ffe7a0;
+
+    margin:25px auto;
+
+}
+
+.message{
+
+    line-height:1.8;
+
+    font-size:20px;
+
+    margin-bottom:45px;
+
+}
+
+.button{
+
+    width:180px;
+    height:180px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    background:
+    radial-gradient(circle at 30% 25%,
+    rgba(255,255,255,.85),
+    rgba(255,255,255,.15) 35%,
+    rgba(255,255,255,.08) 70%);
+
+    border:2px solid rgba(255,255,255,.45);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    inset -8px -8px 20px rgba(255,255,255,.12),
+    inset 8px 8px 20px rgba(255,255,255,.18),
+    0 0 30px rgba(255,255,255,.15);
+
+    transition:.35s;
+
+}
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:0;
+  
+    opacity:.2;
+      
+    filter:blur(8px);
+
+    opacity:.35;
+
+    animation:waterMove 10s ease-in-out infinite alternate;
+
+}
+
+
+@keyframes waterMove{
+
+    from{
+
+        transform:translateX(-30px) translateY(-20px);
+
+    }
+
+    to{
+
+        transform:translateX(40px) translateY(20px);
+
+    }
+
+}
+
+.gallery-link{
+
+    display:block;
+
+    margin-top:28px;
+
+    color:#F8FAF8;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    opacity:.8;
+
+    transition:.3s;
+
+}
+
+.gallery-link:hover{
+
+    opacity:1;
+
+    color:#ffe7a0;
+
+  }
